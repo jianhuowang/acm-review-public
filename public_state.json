@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-11T00:55:20+00:00",
+  "generated_at": "2026-11-27T04:41:01+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -28,8 +28,8 @@
       "source": "Codeforces",
       "url": "https://codeforces.com/problemset/problem/1920/D",
       "stage": "R1",
-      "next_review": "2026-09-24",
-      "review_type": "迁移/局部回忆",
+      "next_review": "2026-11-21",
+      "review_type": "约 5 分钟局部口述复测（未精确计时）",
       "route": "短期复习"
     },
     {
@@ -46,10 +46,10 @@
       "id": "nc17059-first-last",
       "title": "牛客 NC17059 队列 FIRST/LAST 操作",
       "source": "牛客",
-      "url": null,
+      "url": "https://ac.nowcoder.com/acm/problem/17059",
       "stage": "R0",
       "next_review": "2026-09-22",
-      "review_type": "原题 H0 模型复测",
+      "review_type": "最多5分钟局部无提示口述检验（未精确计时）",
       "route": "短期复习"
     },
     {
@@ -58,8 +58,8 @@
       "source": "QOJ",
       "url": "https://qoj.ac/contest/4113/problem/20246",
       "stage": "R0",
-      "next_review": "2026-09-23",
-      "review_type": "原题 H0 模型复测",
+      "next_review": "2026-11-20",
+      "review_type": "局部口述复测（未精确计时）",
       "route": "短期复习"
     },
     {
@@ -400,6 +400,136 @@
       "stage": "R0",
       "next_review": "2026-11-14",
       "review_type": "5分钟局部 H0 数值安全检查",
+      "route": "短期复习"
+    },
+    {
+      "id": "nowcoder-85c8140d47d2411eaa653d4dcbd3d4ce",
+      "title": "小苯的矩阵反转",
+      "source": "牛客",
+      "url": "https://www.nowcoder.com/practice/85c8140d47d2411eaa653d4dcbd3d4ce",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "候选：最多5分钟局部无提示分类检验",
+      "route": "候选池"
+    },
+    {
+      "id": "cf-1747c",
+      "title": "Codeforces 1747C Swap Game",
+      "source": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1747/C",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "候选：最多5分钟局部无提示策略证明检验",
+      "route": "候选池"
+    },
+    {
+      "id": "lanqiao-21232",
+      "title": "蓝桥 21232（土地整平，题意简称）",
+      "source": "蓝桥云课",
+      "url": "https://www.lanqiao.cn/problems/21232/learning/",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "候选：最多5分钟局部无提示计数推导检验",
+      "route": "候选池"
+    },
+    {
+      "id": "nowcoder-144012-f",
+      "title": "[NOIP2015] 跳石头",
+      "source": "牛客竞赛 144012 F / NOIP 2015",
+      "url": "https://ac.nowcoder.com/acm/contest/144012/F",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "候选：局部无提示阈值判定",
+      "route": "候选池"
+    },
+    {
+      "id": "luogu-p12840",
+      "title": "OCR 校正",
+      "source": "蓝桥杯 2025 国赛 C/C++ 大学 A 组",
+      "url": "https://www.luogu.com.cn/problem/P12840",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "候选：最多 5 分钟局部无提示计数检验",
+      "route": "候选池"
+    },
+    {
+      "id": "cf-gym-105161-i",
+      "title": "Integer Reaction",
+      "source": "Codeforces Gym 105161 I（2024 江苏省大学生程序设计竞赛）",
+      "url": "https://codeforces.com/gym/105161/problem/I",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "原题实现复写",
+      "route": "候选池"
+    },
+    {
+      "id": "cf-gym-105161-k",
+      "title": "Number Deletion Game",
+      "source": "Codeforces Gym 105161 K（2024 江苏省大学生程序设计竞赛）",
+      "url": "https://codeforces.com/gym/105161/problem/K",
+      "stage": "Calibrate",
+      "next_review": null,
+      "review_type": "原题证明复盘",
+      "route": "候选池"
+    },
+    {
+      "id": "qoj-25509",
+      "title": "夏日归途",
+      "source": "2026 年第七届辽宁省大学生程序设计竞赛 E",
+      "url": "https://qoj.ac/problem/25509",
+      "stage": "R0",
+      "next_review": "2026-11-22",
+      "review_type": "5 分钟局部无提示检验",
+      "route": "短期复习"
+    },
+    {
+      "id": "nc268119",
+      "title": "小红的矩阵修改",
+      "source": "牛客每日一题 / 牛客周赛 Round 32",
+      "url": "https://www.nowcoder.com/practice/e556fd4852954529aec85940801200a1",
+      "stage": "R0",
+      "next_review": "2026-11-23",
+      "review_type": "5 分钟局部无提示检验",
+      "route": "短期复习"
+    },
+    {
+      "id": "nowcoder-143407-a",
+      "title": "叮咚集，大狗交",
+      "source": "牛客挑战赛94 A",
+      "url": "https://ac.nowcoder.com/acm/contest/143407/A",
+      "stage": "R0",
+      "next_review": "2026-11-22",
+      "review_type": "5 分钟局部无提示检验",
+      "route": "短期复习"
+    },
+    {
+      "id": "cf-gym-104901-a",
+      "title": "Many Many Heads",
+      "source": "2023 ICPC 济南站 A",
+      "url": "https://codeforces.com/gym/104901/problem/A",
+      "stage": "R0",
+      "next_review": "2026-11-24",
+      "review_type": "5 分钟局部无提示检验",
+      "route": "短期复习"
+    },
+    {
+      "id": "nowcoder-nc266843",
+      "title": "喜欢序列",
+      "source": "牛客每日一题 / 牛客小白月赛86 F",
+      "url": "https://www.nowcoder.com/practice/d2cea77fa29440fb9e280c02157c2fad",
+      "stage": "R0",
+      "next_review": "2026-11-28",
+      "review_type": "5 分钟局部无提示检验",
+      "route": "短期复习"
+    },
+    {
+      "id": "nowcoder-d2965f43ef43453499c4af276b60c351",
+      "title": "方豆子",
+      "source": "牛客",
+      "url": "https://www.nowcoder.com/practice/d2965f43ef43453499c4af276b60c351",
+      "stage": "R0",
+      "next_review": "2026-11-28",
+      "review_type": "5分钟局部无提示检验",
       "route": "短期复习"
     },
     {
