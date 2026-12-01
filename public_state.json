@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T02:38:13+00:00",
+  "generated_at": "2026-12-01T03:49:52+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -550,6 +550,16 @@
       "stage": "R0",
       "next_review": "2026-12-02",
       "review_type": "最多5分钟局部无提示建模检验",
+      "route": "短期复习"
+    },
+    {
+      "id": "nowcoder-aa8beffb104a4d4fb4e2594a0b20dbb6",
+      "title": "萌芽",
+      "source": "牛客",
+      "url": "https://www.nowcoder.com/practice/aa8beffb104a4d4fb4e2594a0b20dbb6",
+      "stage": "R0",
+      "next_review": "2026-12-03",
+      "review_type": "5 分钟局部无提示检验",
       "route": "短期复习"
     },
     {
