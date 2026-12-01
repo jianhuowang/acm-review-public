@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T07:45:39+00:00",
+  "generated_at": "2026-12-01T02:38:13+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -541,6 +541,16 @@
       "next_review": null,
       "review_type": "连续段扫描迁移检验",
       "route": "候选池"
+    },
+    {
+      "id": "cf-65d",
+      "title": "Codeforces 65D Harry Potter and the Sorting Hat",
+      "source": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/65/D",
+      "stage": "R0",
+      "next_review": "2026-12-02",
+      "review_type": "最多5分钟局部无提示建模检验",
+      "route": "短期复习"
     },
     {
       "id": "spying-on-the-beaver",
