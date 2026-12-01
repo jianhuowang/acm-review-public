@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T03:49:52+00:00",
+  "generated_at": "2026-12-01T04:13:56+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -561,6 +561,16 @@
       "next_review": "2026-12-03",
       "review_type": "5 分钟局部无提示检验",
       "route": "短期复习"
+    },
+    {
+      "id": "luogu-p2922",
+      "title": "P2922 [USACO08DEC] Secret Message G",
+      "source": "洛谷/USACO",
+      "url": "https://www.luogu.com.cn/problem/P2922",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "字典树即时迁移",
+      "route": "候选池"
     },
     {
       "id": "spying-on-the-beaver",
