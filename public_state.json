@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T04:13:56+00:00",
+  "generated_at": "2026-12-01T08:17:16+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -549,7 +549,7 @@
       "url": "https://codeforces.com/problemset/problem/65/D",
       "stage": "R0",
       "next_review": "2026-12-02",
-      "review_type": "最多5分钟局部无提示建模检验",
+      "review_type": "局部核心实现检验",
       "route": "短期复习"
     },
     {
@@ -571,6 +571,16 @@
       "next_review": null,
       "review_type": "字典树即时迁移",
       "route": "候选池"
+    },
+    {
+      "id": "luogu-p12177",
+      "title": "P12177 [蓝桥杯 2025 省 Python B] 异或和",
+      "source": "洛谷/蓝桥杯",
+      "url": "https://www.luogu.com.cn/problem/P12177",
+      "stage": "R0",
+      "next_review": "2026-12-04",
+      "review_type": "5分钟局部无提示检验",
+      "route": "短期复习"
     },
     {
       "id": "spying-on-the-beaver",
