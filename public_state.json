@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:17:16+00:00",
+  "generated_at": "2026-12-01T09:50:38+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -580,6 +580,16 @@
       "stage": "R0",
       "next_review": "2026-12-04",
       "review_type": "5分钟局部无提示检验",
+      "route": "短期复习"
+    },
+    {
+      "id": "CF1503C",
+      "title": "Travelling Salesman Problem",
+      "source": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1503/C",
+      "stage": "R0",
+      "next_review": "2026-12-03",
+      "review_type": "建模复测",
       "route": "短期复习"
     },
     {
