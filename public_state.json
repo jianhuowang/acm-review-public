@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:50:38+00:00",
+  "generated_at": "2026-12-03T03:58:39+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -590,6 +590,16 @@
       "stage": "R0",
       "next_review": "2026-12-03",
       "review_type": "建模复测",
+      "route": "短期复习"
+    },
+    {
+      "id": "nowcoder-76133-g",
+      "title": "小红的子序列权值和（hard）",
+      "source": "牛客周赛 Round 35 G",
+      "url": "https://ac.nowcoder.com/acm/contest/76133/G",
+      "stage": "R0",
+      "next_review": "2026-12-06",
+      "review_type": "5分钟局部无提示公式推导",
       "route": "短期复习"
     },
     {
