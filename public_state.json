@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T03:58:39+00:00",
+  "generated_at": "2026-12-03T04:59:28+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -600,6 +600,16 @@
       "stage": "R0",
       "next_review": "2026-12-06",
       "review_type": "5分钟局部无提示公式推导",
+      "route": "短期复习"
+    },
+    {
+      "id": "nowcoder-d899ed7b98824dc18e09bd13c2be2448",
+      "title": "牛客：统计明确大于当前节点的元素个数",
+      "source": "牛客",
+      "url": "https://www.nowcoder.com/practice/d899ed7b98824dc18e09bd13c2be2448",
+      "stage": "R0",
+      "next_review": "2026-12-05",
+      "review_type": "5分钟局部无提示建模复测",
       "route": "短期复习"
     },
     {
