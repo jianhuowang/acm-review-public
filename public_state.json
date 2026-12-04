@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T05:43:14+00:00",
+  "generated_at": "2026-12-04T05:43:48+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -621,6 +621,16 @@
       "next_review": null,
       "review_type": "局部口述检验",
       "route": "候选池"
+    },
+    {
+      "id": "NC-0a8b5b11b3b8442da62cf68eada06d57",
+      "title": "单选错位",
+      "source": "牛客每日一题",
+      "url": "https://www.nowcoder.com/practice/0a8b5b11b3b8442da62cf68eada06d57",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "",
+      "route": "归档"
     },
     {
       "id": "spying-on-the-beaver",
