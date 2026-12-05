@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T05:43:48+00:00",
+  "generated_at": "2026-12-05T11:54:52+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -631,6 +631,16 @@
       "next_review": null,
       "review_type": "",
       "route": "归档"
+    },
+    {
+      "id": "NC-2b2f866a119048b6b23fa5152e5bfd27",
+      "title": "Bingbong的蛋仔世界",
+      "source": "牛客",
+      "url": "https://www.nowcoder.com/practice/2b2f866a119048b6b23fa5152e5bfd27",
+      "stage": "R0",
+      "next_review": "2026-12-07",
+      "review_type": "局部正确性证明复测",
+      "route": "短期复习"
     },
     {
       "id": "spying-on-the-beaver",
