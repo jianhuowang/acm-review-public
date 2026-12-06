@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T11:54:52+00:00",
+  "generated_at": "2026-12-06T06:32:46+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -640,6 +640,16 @@
       "stage": "R0",
       "next_review": "2026-12-07",
       "review_type": "局部正确性证明复测",
+      "route": "短期复习"
+    },
+    {
+      "id": "cf-2294c",
+      "title": "CF2294C（三段数组划分计数）",
+      "source": "Codeforces",
+      "url": "https://codeforces.com/contest/2294/problem/C",
+      "stage": "R0",
+      "next_review": "2026-12-09",
+      "review_type": "原题 H0 建模复测",
       "route": "短期复习"
     },
     {
