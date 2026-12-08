@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:32:07+00:00",
+  "generated_at": "2026-12-08T03:13:42+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -661,6 +661,16 @@
       "next_review": "2026-12-09",
       "review_type": "局部无提示实现复测",
       "route": "短期复习"
+    },
+    {
+      "id": "nowcoder-295893",
+      "title": "小红的数组查询（二）",
+      "source": "牛客",
+      "url": "https://www.nowcoder.com/practice/477f3c3d1aee4fc080a8119db15c2f7d",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "局部边界检验",
+      "route": "候选池"
     },
     {
       "id": "spying-on-the-beaver",
