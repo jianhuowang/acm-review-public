@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T03:13:42+00:00",
+  "generated_at": "2026-12-09T02:57:20+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -670,6 +670,16 @@
       "stage": "R0",
       "next_review": null,
       "review_type": "局部边界检验",
+      "route": "候选池"
+    },
+    {
+      "id": "cf-2275d",
+      "title": "Precision Alignment",
+      "source": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/2275/D",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "局部代价推导检验",
       "route": "候选池"
     },
     {
