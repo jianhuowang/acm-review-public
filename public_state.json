@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T04:50:08+00:00",
+  "generated_at": "2026-12-10T10:16:05+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -691,6 +691,16 @@
       "next_review": null,
       "review_type": "实现严谨性迁移",
       "route": "候选池"
+    },
+    {
+      "id": "cf-1872d",
+      "title": "Plus Minus Permutation",
+      "source": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1872/D",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "",
+      "route": "归档"
     },
     {
       "id": "spying-on-the-beaver",
