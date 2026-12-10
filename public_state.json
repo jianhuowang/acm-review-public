@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T02:57:20+00:00",
+  "generated_at": "2026-12-10T04:50:08+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -680,6 +680,16 @@
       "stage": "R0",
       "next_review": null,
       "review_type": "局部代价推导检验",
+      "route": "候选池"
+    },
+    {
+      "id": "cf-79a",
+      "title": "Bus Game",
+      "source": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/79/A",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "实现严谨性迁移",
       "route": "候选池"
     },
     {
