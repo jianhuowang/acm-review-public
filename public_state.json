@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T10:16:05+00:00",
+  "generated_at": "2026-12-11T06:27:49+00:00",
   "items": [
     {
       "id": "nowcoder-big-integer-maze",
@@ -701,6 +701,16 @@
       "next_review": null,
       "review_type": "",
       "route": "归档"
+    },
+    {
+      "id": "cf-1857c",
+      "title": "Assembly via Minimums",
+      "source": "Codeforces",
+      "url": "https://codeforces.com/problemset/problem/1857/C",
+      "stage": "R0",
+      "next_review": null,
+      "review_type": "局部贡献反推检验",
+      "route": "候选池"
     },
     {
       "id": "spying-on-the-beaver",
